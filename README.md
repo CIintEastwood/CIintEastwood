@@ -15,8 +15,8 @@
 
 <div align="center">
   
-༎ ㅤ[**r𝕖𝕟try**](https://rentry.co/Frank-N-Furter)ㅤ<img width="40" height="40" alt="18766" src="https://github.com/user-attachments/assets/6425c6a2-399d-49b9-a145-437ec20670e2" />
-[𝓪𝕥𝕒book](https://jethro.atabook.org) ㅤ༎
+༎ ㅤ[**rentry**](https://rentry.co/Frank-N-Furter)ㅤ<img width="40" height="40" alt="18766" src="https://github.com/user-attachments/assets/6425c6a2-399d-49b9-a145-437ec20670e2" />
+[contact](https://jethro.atabook.org) ㅤ༎
   
 ![](https://komarev.com/ghpvc/?username=CIintEastwood&style=plastic&label=transylvanians&color=772042&base=5347)
 
